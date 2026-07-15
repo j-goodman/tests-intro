@@ -19,4 +19,10 @@ describe('Tests for utility functions', () => {
         expect(nthPrime(4)).to.equal(7)
         expect(nthPrime(-1)).to.equal(null)
     })
+
+    it('sumArray adds all the array values together.', () => {
+        expect(sumArray([5, 10, 15])).to.equal(30)
+        expect(sumArray([])).to.equal(0)
+        expect(sumArray([10.5, -30])).to.equal(-19.5)
+    })
 })
