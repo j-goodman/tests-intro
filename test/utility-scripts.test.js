@@ -1,0 +1,22 @@
+const { expect } = require('chai')
+const {
+    reverseArray,
+    nthPrime,
+    sumArray,
+    removeDuplicates,
+    countVowels
+} = require('../utility-scripts')
+
+describe('Tests for utility functions', () => {
+    it('reverseArray returns a new reversed array', () => {
+        expect(reverseArray([1, 2, 3])).to.deep.equal([3, 2, 1])
+        expect(reverseArray(["a", "b", "c"])).to.deep.equal(["c", "b", "a"])
+        expect(reverseArray([])).to.deep.equal([])
+    })
+
+    it('nthPrime returns the nth prime number, and handles an invalid input', () => {
+        expect(nthPrime(1)).to.equal(2)
+        expect(nthPrime(4)).to.equal(7)
+        expect(nthPrime(-1)).to.equal(null)
+    })
+})

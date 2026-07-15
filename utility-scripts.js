@@ -65,8 +65,16 @@ const countVowels = str => {
 	return count
 }
 
-console.log('reverseArray test:', reverseArray([1, 2, 3, 4])) // should be [ 4, 3, 2, 1 ]
-console.log('nthPrime test:', nthPrime(4)) // should be 7
-console.log('sumArray test:', sumArray([5, 10, 15])) // should be 30
-console.log('removeDuplicates test:', removeDuplicates([1, 1, 2, 3, 3, 4])) // should be [ 1, 2, 3, 4 ]
-console.log('countVowels test:', countVowels('HELLO world')) // should be 3
+module.exports = {
+    reverseArray,
+    nthPrime,
+    sumArray,
+    removeDuplicates,
+    countVowels
+}
+
+// console.log('reverseArray test:', reverseArray([1, 2, 3, 4])) // should be [ 4, 3, 2, 1 ]
+// console.log('nthPrime test:', nthPrime(4)) // should be 7
+// console.log('sumArray test:', sumArray([5, 10, 15])) // should be 30
+// console.log('removeDuplicates test:', removeDuplicates([1, 1, 2, 3, 3, 4])) // should be [ 1, 2, 3, 4 ]
+// console.log('countVowels test:', countVowels('HELLO world')) // should be 3

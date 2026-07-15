@@ -1,0 +1,16 @@
+{
+  "name": "tests-intro",
+  "version": "1.0.0",
+  "main": "utility-scripts.js",
+  "scripts": {
+    "test": "mocha"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "chai": "^6.2.2",
+    "mocha": "^11.7.6"
+  }
+}
